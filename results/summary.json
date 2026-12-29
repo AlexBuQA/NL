@@ -1,0 +1,205 @@
+{
+  "seed": 42,
+  "fast_mode": false,
+  "kowit": {
+    "n": 2502,
+    "n_positive": 1243,
+    "n_negative": 1259,
+    "multi_mechanism_share": 0.12791633145615447,
+    "det_best_method": "Headline + lead TF-IDF + LogReg",
+    "det_best_f1": 0.5590551181102362,
+    "det_selection": "validation",
+    "det_tfidf_raw_f1": 0.6306620209059234,
+    "det_tfidf_lemma_f1": 0.6312056737588653,
+    "det_char_logreg_f1": 0.5726141078838174,
+    "det_context_f1": 0.5590551181102362,
+    "det_w2v_f1": 0.5977859778597786,
+    "det_ft_f1": 0.5504587155963303,
+    "int_best_method": "TF-IDF char + LogReg",
+    "int_best_macro_f1": 0.26508255635932654,
+    "int_selection": "validation",
+    "int_logreg_macro_f1": 0.21232345277988002,
+    "int_char_macro_f1": 0.26508255635932654,
+    "types_counts": {
+      "Collocation": 370,
+      "Reference": 324,
+      "Polysemy": 169,
+      "Idiom": 160,
+      "Nonce word": 108,
+      "Phonetic similarity": 56,
+      "Oxymoron": 33,
+      "Homonymy": 23
+    }
+  },
+  "restaurants": {
+    "n": 47139,
+    "mention_rates": {
+      "food": 0.6705063747639959,
+      "interior": 0.6861197734360084,
+      "service": 0.6913171683743822
+    },
+    "general_zero_share": 0.9321368718046628,
+    "mention_best": {
+      "food": {
+        "method": "TF-IDF word + LinearSVC",
+        "f1": 0.8543307086614174,
+        "f1_macro": 0.7792639552634202,
+        "val_f1": 0.851501272264631
+      },
+      "interior": {
+        "method": "TF-IDF word + LinearSVC",
+        "f1": 0.8556072517246912,
+        "f1_macro": 0.7794356733400905,
+        "val_f1": 0.853309481216458
+      },
+      "service": {
+        "method": "TF-IDF word + LinearSVC",
+        "f1": 0.8581199300143153,
+        "f1_macro": 0.7811329334980366,
+        "val_f1": 0.8556528584079504
+      }
+    },
+    "mention_selection": "validation",
+    "mention_tfidf_word": {
+      "food": 0.8501590490540767,
+      "interior": 0.8506890646660686,
+      "service": 0.8520048602673147
+    },
+    "mention_char_logreg": {
+      "food": 0.8413034278459586,
+      "interior": 0.8408095828170178,
+      "service": 0.8414483947778963
+    },
+    "sent_best": {
+      "food": {
+        "method": "TF-IDF word + LogReg balanced",
+        "macro_f1": 0.5656065638301371,
+        "accuracy": 0.8259488645386692,
+        "neutral_f1": 0.16167664670658682,
+        "neutral_recall": 0.1409921671018277,
+        "val_macro_f1": 0.5623626778315277
+      },
+      "interior": {
+        "method": "TF-IDF word + LogReg balanced",
+        "macro_f1": 0.4794253150247445,
+        "accuracy": 0.7806651198762568,
+        "neutral_f1": 0.155005382131324,
+        "neutral_recall": 0.1572052401746725,
+        "val_macro_f1": 0.4975723519470707
+      },
+      "service": {
+        "method": "TF-IDF char + LogReg balanced",
+        "macro_f1": 0.5837866089772024,
+        "accuracy": 0.8091062913397938,
+        "neutral_f1": 0.13559322033898305,
+        "neutral_recall": 0.1696969696969697,
+        "val_macro_f1": 0.5935892196532969
+      }
+    },
+    "sent_selection": "validation",
+    "prep_raw_vs_stem": [
+      {
+        "variant": "Без стемминга (raw word TF-IDF)",
+        "F1": 0.8461099796334012,
+        "macro_F1": 0.7721040548638478,
+        "fit_sec": 0.8697753679998641
+      },
+      {
+        "variant": "Стемминг Snowball (stem word TF-IDF)",
+        "F1": 0.8506890646660686,
+        "macro_F1": 0.7793084819262709,
+        "fit_sec": 0.5589311960002306
+      }
+    ],
+    "interior_slice_error": [
+      {
+        "aspect": "interior",
+        "error_slice": "Контраст «но/однако»",
+        "n": 3983,
+        "error_rate": 0.23826261611850363,
+        "overall_error_rate": 0.21933488012374322
+      },
+      {
+        "aspect": "interior",
+        "error_slice": "Длинный отзыв >120 слов",
+        "n": 2681,
+        "error_rate": 0.22379709063782172,
+        "overall_error_rate": 0.21933488012374322
+      },
+      {
+        "aspect": "interior",
+        "error_slice": "Без явного словаря interior",
+        "n": 1540,
+        "error_rate": 0.2597402597402597,
+        "overall_error_rate": 0.21933488012374322
+      }
+    ]
+  },
+  "telegram": {
+    "n_raw": 97151,
+    "date_min": "2020-06-12 21:17:41",
+    "date_max": "2024-11-02 09:02:25",
+    "n_clean": 91477,
+    "n_periods": 12,
+    "period_counts": {
+      "2020": 731,
+      "2021": 2819,
+      "2022-H1": 1690,
+      "2022-H2": 1718,
+      "2023-Q1": 3351,
+      "2023-Q2": 8012,
+      "2023-Q3": 10422,
+      "2023-Q4": 6251,
+      "2024-Q1": 7749,
+      "2024-Q2": 16537,
+      "2024-Q3": 16424,
+      "2024-Q4": 15773
+    },
+    "nmf_coherence_mean": 0.6573740316206359,
+    "lda_coherence_mean": 0.45786055861480324,
+    "baseline_table": [
+      {
+        "method": "NMF",
+        "coherence_c_v": 0.6864478189328249,
+        "silhouette_tfidf": 0.005627806031843776,
+        "fit_coh_sec": 1.2292395260001285,
+        "top3_topics": "дел, летн, мужчин, задержа, суд, год, лет, полиц | област, сообщ, всу, курск, беспилотник, украинск, губернатор, белгородск | росс, украин, путин, стран, российск, год, президент, воен"
+      },
+      {
+        "method": "LDA",
+        "coherence_c_v": 0.5066398376646619,
+        "silhouette_tfidf": 0.0026296231319896555,
+        "fit_coh_sec": 10.310151245999805,
+        "top3_topics": "област, пострада, всу, человек, район, спецназ, архангел, удар | московск, животн, москв, собак, поезд, снег, разб, зоопарк | летн, дел, мужчин, суд, задержа, полиц, сотрудник, женщин"
+      },
+      {
+        "method": "TF-IDF + KMeans",
+        "coherence_c_v": 0.6066740438708904,
+        "silhouette_tfidf": 0.00577946713570285,
+        "fit_coh_sec": 1.605092925000008,
+        "top3_topics": "летн, дел, мужчин, задержа, суд, полиц, уголовн, сотрудник | москв, впш, нов, год, перв, московск, сегодн, работ | эфир, прям, росс, рубл, крокус, област, украин, теракт"
+      }
+    ],
+    "adj_match_mean": {
+      "LDA": 0.16742424242424242,
+      "NMF": 0.32045454545454544
+    },
+    "channel_coherence_range": [
+      0.6726216377791685,
+      0.7424855194969231
+    ],
+    "channel_highest": "Два майора",
+    "channel_lowest": "SHOT",
+    "top_channel_names": [
+      "Readovka",
+      "РИА Новости",
+      "Varlamov News",
+      "Раньше всех. Ну почти.",
+      "Mash",
+      "SHOT",
+      "112",
+      "Два майора"
+    ],
+    "latin_word_share_mean": 0.017268683377788693
+  }
+}
